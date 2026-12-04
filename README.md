@@ -1,5 +1,6 @@
-![BiteCheck’s animated homepage hero](./Front-End/src/assets/@readMe/bitecheck-hero.gif)
 # BiteCheck Brisbane
+
+![BiteCheck’s animated homepage hero](./Front-End/src/assets/@readMe/bitecheck-hero.gif)
 
 [Live Demo](https://rotricoo.github.io/Bite-Check-Brisbane/)
 
