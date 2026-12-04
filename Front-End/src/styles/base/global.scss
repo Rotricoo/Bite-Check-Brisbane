@@ -31,6 +31,12 @@ main {
   flex: 1;
 }
 
+.layout__demo-notice {
+  margin: 0;
+  padding: 0.5rem 1rem;
+  text-align: center;
+}
+
 @media print {
   @page {
     margin: 16mm;

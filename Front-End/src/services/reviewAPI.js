@@ -1,7 +1,17 @@
+import { isDemo } from "../demoMode.js";
+
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:8000";
 const ALL_REVIEWS_ENDPOINT = `${API_BASE_URL}/AllReviews.php`;
 
 export async function getReviews() {
+  if (isDemo) {
+    const { default: reviews } = await import("../data/demoReviews.json");
+    return reviews.map((review) => ({
+      ...review,
+      image: new URL(`../assets/img/${review.image}`, import.meta.url).href,
+    }));
+  }
+
   const response = await fetch(ALL_REVIEWS_ENDPOINT);
 
   if (!response.ok) {
