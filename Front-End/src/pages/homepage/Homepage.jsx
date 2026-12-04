@@ -6,9 +6,9 @@ import { subscribeToNewsletter } from "../../services/newsletterAPI.js";
 //videos and images
 import heroVideo from "../../assets/videos/hero-homepage.mp4";
 import heroImage from "../../assets/img/hero-homepage.jpg";
-import aboutUsImage from "../../assets/img/homepage-aboutUs.png";
-import trendingSpotImage from "../../assets/img/homepage-trendingSpots.jpg";
-import studentPicksImage from "../../assets/img/homepage-studentPicks.jpg";
+import aboutUsImage from "../../assets/img/homepage-aboutUs.webp";
+import trendingSpotImage from "../../assets/img/homepage-trendingSpots.webp";
+import studentPicksImage from "../../assets/img/homepage-studentPicks.webp";
 // Icons
 import newsletterIcon from "../../assets/icons/homepage-news-icon.svg";
 import instagramIcon from "../../assets/icons/socialMedia-instagram-icon.svg";

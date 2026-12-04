@@ -68,11 +68,11 @@
 │   │   │   │   └── socialMedia-x-icon.svg
 │   │   │   ├── img
 │   │   │   │   ├── about-us-hero.jpg
-│   │   │   │   ├── allreviews-bg--header.jpg
+│   │   │   │   ├── allreviews-bg--header.webp
 │   │   │   │   ├── hero-homepage.jpg
-│   │   │   │   ├── homepage-aboutUs.png
-│   │   │   │   ├── homepage-studentPicks.jpg
-│   │   │   │   ├── homepage-trendingSpots.jpg
+│   │   │   │   ├── homepage-aboutUs.webp
+│   │   │   │   ├── homepage-studentPicks.webp
+│   │   │   │   ├── homepage-trendingSpots.webp
 │   │   │   │   └── personal-pics
 │   │   │   │       ├── henrique-profile.jpg
 │   │   │   │       └── rodrigo-profile.jpg

@@ -35,7 +35,7 @@
     "tags": [
       "trending"
     ],
-    "image": "homepage-trendingSpots.jpg",
+    "image": "homepage-trendingSpots.webp",
     "description": "A share plate pairs crisp vegetables with a smoky sesame dressing.",
     "rating": 8.0,
     "createdAt": "2026-06-02",
@@ -61,7 +61,7 @@
       "student pick",
       "trending"
     ],
-    "image": "homepage-studentPicks.jpg",
+    "image": "homepage-studentPicks.webp",
     "description": "A toasted pumpkin sandwich comes with a tart apple slaw.",
     "rating": 8.5,
     "createdAt": "2026-06-03",
@@ -86,7 +86,7 @@
     "tags": [
       "trending"
     ],
-    "image": "allreviews-bg--header.jpg",
+    "image": "allreviews-bg--header.webp",
     "description": "Lemon chickpeas and warm flatbread make a filling afternoon plate.",
     "rating": 9.0,
     "createdAt": "2026-06-04",

@@ -1,43 +1,41 @@
 ![BiteCheck’s animated homepage hero](./Front-End/src/assets/@readMe/bitecheck-hero.gif)
 # BiteCheck Brisbane
 
-BiteCheck is a full-stack food review website built to help students find affordable places to eat in Brisbane. Reviews highlight what we ordered, what it cost, and whether we’d go back, with suburb search, price and category filters, and rating-based sorting.
+BiteCheck Brisbane helps students find affordable places to eat in Brisbane. Each review covers what we ordered, what it cost, and whether we would go back. We built it for a Web Development assessment at Victoria University Brisbane.
 
-We built BiteCheck for a Web Development assessment at Victoria University Brisbane. The project combines a React front end with a PHP back end and a MySQL database.
+## Portfolio demo and original application
+
+Both modes use the same React interface. Choose the demo to explore the review experience or the original application to see how the front end connects to a PHP API and a MySQL database.
+
+**Portfolio demo** · A read-only build for GitHub Pages. The review catalogue comes from a bundled [JSON data file](./Front-End/src/data/demoReviews.json) containing four fictional venues and reviews. You can browse Trending Spots and Student Picks, search, filter, sort and open individual reviews. Admin, contact and newsletter features are disabled in this build. GitHub Pages publication is pending.
+
+**Original application** · React requests reviews from the [PHP API](./Back-end/AllReviews.php), which reads them from MySQL. With PHP and MySQL configured, the application also supports contact messages, newsletter sign-ups and admin tools for creating, editing and deleting reviews, including image uploads.
+
+## Run locally
+
+Use Node.js 24 to match the deployment workflow. Run these commands from the repository root to preview the static demo:
+
+```bash
+cd Front-End
+npm ci
+npm run build:demo
+npm run preview -- --mode demo
+```
+
+Open the preview address printed by Vite, including `/Bite-Check-Brisbane/`. GitHub Pages serves the same build output from `Front-End/dist-demo/`.
+
+For the original front end, run `npm run dev` from `Front-End/` and set `VITE_API_BASE_URL` to your configured PHP API URL. The development default is `http://localhost:8000`. The API requires a MySQL database. The full PHP/MySQL setup has not been verified for this update.
+
+## Tech stack
+
+- [Front end](./Front-End/) · React, Vite, React Router, Sass and ESLint
+- [Back end](./Back-end/) · PHP and MySQL
 
 ## Team and contributions
 
 **Rodrigo Souza:** Led the front-end work, from designing the interface to building it in React. Helped write and organise the site content, selected imagery for the reviews, and edited visuals using Photoshop and AI-assisted tools. Also worked with Henrique to connect the React interface to the back end.
 
 **Henrique Alves:** Led the back-end development, including the PHP application logic and MySQL database. Helped shape the overall application architecture and contributed to design decisions.
-
-## Features
-
-- Browse Brisbane food reviews, trending spots and student picks.
-- Filter by category, price or cuisine, search by suburb and sort by rating or date.
-- Read individual reviews, sign up for the newsletter or send a contact message.
-- Create, edit and delete reviews through the admin panel, with support for image uploads.
-
-## Tech stack
-
-| Front end | Back end |
-| --- | --- |
-| React, Vite, React Router, Sass, ESLint | PHP, MySQL |
-
-The React interface lives in `Front-End/`. The PHP API lives in `Back-end/`, and uploaded review images are stored in `Back-end/uploads/reviews/`.
-
-## Demo status
-
-The original PHP host is offline. The static portfolio build is prepared for GitHub Pages under `/Bite-Check-Brisbane/`.
-
-| Mode | Review source | Available features |
-| --- | --- | --- |
-| Static demo | Four fictional reviews in `Front-End/src/data/demoReviews.json` | Home, trending spots, student picks, search, filters, sorting and review details. Contact, newsletter and admin are disabled. |
-| Original application | PHP API and MySQL | The same browsing screens, plus newsletter subscriptions, contact messages and admin tools when the backend and database are configured. |
-
-From `Front-End/`, run `npm ci`. Use `npm run build:demo` followed by `npm run preview -- --mode demo` and open `/Bite-Check-Brisbane/` on the preview server. Demo links use a hash, so a direct link such as `/Bite-Check-Brisbane/#/reviews/laneway-rice-kitchen` survives a reload on static hosting. Only the contents of `Front-End/dist-demo/` belong on Pages.
-
-For the original application, use `npm run dev` or `npm run build`. This mode uses BrowserRouter and reads reviews from `AllReviews.php` at `VITE_API_BASE_URL` (default `http://localhost:8000`). It requires a configured PHP server and MySQL database. The full PHP/MySQL flow has not been verified for this change.
 
 ## Image credits
 
