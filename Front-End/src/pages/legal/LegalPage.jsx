@@ -14,8 +14,8 @@ const legalPages = {
         text: isDemo ? "The portfolio demo has no contact or newsletter forms." : "The contact form may collect a visitor name, email address, subject, and message so the form can demonstrate a working database connection.",
       },
       {
-        title: "How we use it",
-        text: isDemo ? "The venues, reviews, prices, and ratings are fictional." : "Submitted contact details are used only for testing, assessment, and project demonstration. They are not used for marketing or shared with third parties.",
+        title: isDemo ? "Review data" : "How we use it",
+        text: isDemo ? "The review catalogue is a static snapshot from the original assessment database. It contains venue information and the students’ reviews." : "Submitted contact details are used only for testing, assessment, and project demonstration. They are not used for marketing or shared with third parties.",
       },
       {
         title: "Project context",
@@ -34,7 +34,7 @@ const legalPages = {
       },
       {
         title: "Review content",
-        text: "Reviews, ratings, prices, and restaurant details may include sample or demonstration content while the project is being developed and assessed.",
+        text: isDemo ? "Reviews, prices, and venue details reflect the original assessment. Some photos are illustrative." : "Reviews, ratings, prices, and restaurant details may include sample or demonstration content while the project is being developed and assessed.",
       },
       {
         title: "External links",

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
+import { isDemo } from "../../demoMode.js";
 import { getReviews } from "../../services/reviewAPI.js";
 
 // Import images and videos
@@ -105,32 +106,36 @@ function ReviewDetails() {
               <dd className="review-details__fact-value">{review.cuisine || missingInfoText}</dd>
             </div>
 
-            <div className="review-details__fact">
-              <dt className="review-details__fact-label">Address</dt>
-              <dd className="review-details__fact-value">{review.address || missingInfoText}</dd>
-            </div>
+            {(!isDemo || review.address) && (
+              <div className="review-details__fact">
+                <dt className="review-details__fact-label">Address</dt>
+                <dd className="review-details__fact-value">{review.address || missingInfoText}</dd>
+              </div>
+            )}
 
-            <div className="review-details__fact">
-              <dt className="review-details__fact-label">Links</dt>
-              <dd className="review-details__fact-value review-details__fact-links">
-                {review.websiteUrl && (
-                  <a className="review-details__fact-link" href={review.websiteUrl} target="_blank" rel="noreferrer">
-                    Website
-                  </a>
-                )}
-                {review.instagramUrl && (
-                  <a className="review-details__fact-link" href={review.instagramUrl} target="_blank" rel="noreferrer">
-                    Instagram
-                  </a>
-                )}
-              </dd>
-            </div>
+            {(!isDemo || review.websiteUrl || review.instagramUrl) && (
+              <div className="review-details__fact">
+                <dt className="review-details__fact-label">Links</dt>
+                <dd className="review-details__fact-value review-details__fact-links">
+                  {review.websiteUrl && (
+                    <a className="review-details__fact-link" href={review.websiteUrl} target="_blank" rel="noreferrer">
+                      Website
+                    </a>
+                  )}
+                  {review.instagramUrl && (
+                    <a className="review-details__fact-link" href={review.instagramUrl} target="_blank" rel="noreferrer">
+                      Instagram
+                    </a>
+                  )}
+                </dd>
+              </div>
+            )}
           </dl>
         </div>
 
         <img
           src={review.image}
-          alt={`${review.restaurantName} food`}
+          alt={review.imageAlt ?? `${review.restaurantName} food`}
           className="review-details__image"
           style={{ "--review-image-position": review.imagePosition || "center" }}
         />

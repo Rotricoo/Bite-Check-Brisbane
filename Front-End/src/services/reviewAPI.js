@@ -8,7 +8,8 @@ export async function getReviews() {
     const { default: reviews } = await import("../data/demoReviews.json");
     return reviews.map((review) => ({
       ...review,
-      image: new URL(`../assets/img/${review.image}`, import.meta.url).href,
+      image: new URL(`../assets/img/reviews/${review.image}`, import.meta.url).href,
+      imageAlt: "",
     }));
   }
 

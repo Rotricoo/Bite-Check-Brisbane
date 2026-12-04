@@ -1,102 +1,363 @@
 [
   {
     "id": 1,
-    "slug": "laneway-rice-kitchen",
-    "restaurantName": "Laneway Rice Kitchen",
-    "category": "Restaurant",
+    "slug": "honto",
+    "restaurantName": "Honto",
+    "category": "Japanese",
     "cuisine": "Japanese",
-    "location": "South Brisbane",
-    "priceRange": "$",
+    "location": "Fortitude Valley",
+    "priceRange": "$$$",
+    "rating": 8.9,
+    "createdAt": "2026-08-15T10:35:09",
     "tags": [
-      "student pick"
+      "japanese",
+      "sushi",
+      "trending",
+      "date night"
     ],
-    "image": "hero-homepage.jpg",
-    "description": "A ginger rice bowl with pickled vegetables makes a quick lunch between lectures.",
-    "rating": 7.5,
-    "createdAt": "2026-06-01",
+    "keywords": [
+      "japanese",
+      "sushi",
+      "trending",
+      "date night"
+    ],
+    "image": "honto.webp",
+    "imagePosition": "center 35%",
+    "description": "Moody Japanese dining with strong sharing plates and a polished night-out feeling.",
+    "address": "Alden Street, Fortitude Valley QLD",
     "reviewers": [
       {
-        "name": "Demo reviewer",
-        "rating": 7.5,
-        "amountSpent": "$12",
-        "reviewTitle": "A quick lunch before class",
-        "reviewBody": "The pickles cut through the sweetness of the ginger. The small bowl was enough for lunch."
+        "name": "Henrique",
+        "rating": 8.7,
+        "reviewTitle": "A moody Japanese dinner spot with strong atmosphere",
+        "reviewBody": "Honto feels designed for a slower dinner rather than a quick bite. The room is polished, the lighting is low, and the menu leans into dishes that work best when shared. It is the kind of restaurant that suits a night out where the atmosphere matters as much as the food.",
+        "amountSpent": "$40",
+        "spentDetails": "Chef selection sushi $28 + Margarita $12"
+      },
+      {
+        "name": "Rodrigo",
+        "rating": 9.1,
+        "reviewTitle": "Worth saving for when you want something special",
+        "reviewBody": "This is not the cheapest student meal, but it feels worth it when you want somewhere with more personality. The food is strong, the setting feels memorable, and it works well for dinner with friends or a date night.",
+        "amountSpent": "$30",
+        "spentDetails": "Signature roll $18 + Soft drink $12"
       }
     ]
   },
   {
     "id": 2,
-    "slug": "paper-lantern-table",
-    "restaurantName": "Paper Lantern Table",
-    "category": "Restaurant",
-    "cuisine": "Fusion",
-    "location": "West End",
+    "slug": "sushi-edo",
+    "restaurantName": "Sushi Edo",
+    "category": "Japanese",
+    "cuisine": "Japanese",
+    "location": "Brisbane CBD",
     "priceRange": "$$",
+    "rating": 8.3,
+    "createdAt": "2026-08-15T10:39:19",
     "tags": [
-      "trending"
+      "student pick",
+      "japanese",
+      "sushi",
+      "casual",
+      "lunch"
     ],
-    "image": "homepage-trendingSpots.webp",
-    "description": "A share plate pairs crisp vegetables with a smoky sesame dressing.",
-    "rating": 8.0,
-    "createdAt": "2026-06-02",
+    "keywords": [
+      "sushi",
+      "japanese",
+      "lunch",
+      "student pick",
+      "casual",
+      "brisbane cbd"
+    ],
+    "image": "sushi-edo.webp",
+    "imagePosition": "center",
+    "description": "Quick sushi train option for easy lunches and reliable student-friendly classics.",
+    "address": "Brisbane CBD, QLD",
     "reviewers": [
       {
-        "name": "Demo reviewer",
-        "rating": 8.0,
+        "name": "Henrique",
+        "rating": 8.1,
+        "reviewTitle": "Reliable sushi when you need something quick",
+        "reviewBody": "Sushi Edo is easy to understand: it is quick, casual, and convenient. The sushi train format makes it simple to control how much you spend, and the food feels reliable enough for a lunch between classes.",
         "amountSpent": "$22",
-        "reviewTitle": "Bring a friend",
-        "reviewBody": "The sesame dressing was the highlight. Splitting two plates made more sense than ordering one each."
+        "spentDetails": "Mixed sushi plates and drink"
+      },
+      {
+        "name": "Rodrigo",
+        "rating": 8.4,
+        "reviewTitle": "Good value for a fast student meal",
+        "reviewBody": "This is the kind of place I would use between classes when I want something easy, fresh, and not too expensive. It is not a special occasion restaurant, but it does exactly what a student lunch spot should do.",
+        "amountSpent": "$24",
+        "spentDetails": "Sushi plates and soft drink"
       }
     ]
   },
   {
     "id": 3,
-    "slug": "courtyard-lunch-club",
-    "restaurantName": "Courtyard Lunch Club",
-    "category": "Cafe",
-    "cuisine": "Australian",
-    "location": "Kelvin Grove",
-    "priceRange": "$",
+    "slug": "taros-ramen",
+    "restaurantName": "Taro's Ramen",
+    "category": "Japanese",
+    "cuisine": "Japanese",
+    "location": "South Brisbane",
+    "priceRange": "$$",
+    "rating": 8.6,
+    "createdAt": "2026-08-15T10:39:32",
     "tags": [
       "student pick",
-      "trending"
+      "japanese",
+      "ramen",
+      "comfort food",
+      "dinner"
     ],
-    "image": "homepage-studentPicks.webp",
-    "description": "A toasted pumpkin sandwich comes with a tart apple slaw.",
-    "rating": 8.5,
-    "createdAt": "2026-06-03",
+    "keywords": [
+      "ramen",
+      "japanese",
+      "noodles",
+      "student pick",
+      "south brisbane",
+      "dinner"
+    ],
+    "image": "taros-ramen.webp",
+    "imagePosition": "center 45%",
+    "description": "Comfort ramen with rich broth, good portions, and a strong student-friendly feel.",
+    "address": "South Brisbane, QLD",
     "reviewers": [
       {
-        "name": "Demo reviewer",
+        "name": "Henrique",
         "rating": 8.5,
-        "amountSpent": "$11",
-        "reviewTitle": "Good value on a short break",
-        "reviewBody": "The toast held its crunch, even with the slaw tucked inside. I would order the half portion for a lighter lunch."
+        "reviewTitle": "A warm bowl that feels worth the stop",
+        "reviewBody": "Taro's Ramen has the kind of comfort-food energy that works especially well after a long day. The broth feels rich, the portions are generous, and the overall experience is simple in a good way.",
+        "amountSpent": "$27",
+        "spentDetails": "Ramen bowl and drink"
+      },
+      {
+        "name": "Rodrigo",
+        "rating": 8.7,
+        "reviewTitle": "Student-friendly comfort food",
+        "reviewBody": "I liked that it felt filling without becoming too expensive. It is the kind of place I would recommend when someone wants a proper meal but does not want to overthink dinner.",
+        "amountSpent": "$25",
+        "spentDetails": "Ramen and side dish"
       }
     ]
   },
   {
     "id": 4,
-    "slug": "market-corner-kitchen",
-    "restaurantName": "Market Corner Kitchen",
-    "category": "Cafe",
-    "cuisine": "Mediterranean",
-    "location": "New Farm",
+    "slug": "bella-roma",
+    "restaurantName": "Bella Roma",
+    "category": "Italian",
+    "cuisine": "Italian",
+    "location": "West End",
     "priceRange": "$$",
-    "tags": [
-      "trending"
-    ],
-    "image": "allreviews-bg--header.webp",
-    "description": "Lemon chickpeas and warm flatbread make a filling afternoon plate.",
-    "rating": 9.0,
-    "createdAt": "2026-06-04",
+    "rating": 8.8,
+    "createdAt": "2026-08-15T10:39:34",
+    "tags": [],
+    "keywords": [],
+    "image": "bella-roma.webp",
+    "imagePosition": "center",
+    "description": "Casual Italian spot with fresh pasta, cosy tables, and solid weeknight dinner energy.",
     "reviewers": [
       {
-        "name": "Demo reviewer",
-        "rating": 9.0,
-        "amountSpent": "$19",
-        "reviewTitle": "Worth taking a seat",
-        "reviewBody": "The flatbread came warm enough to scoop up the chickpeas. Leave time for a sit-down meal."
+        "name": "Henrique",
+        "rating": 8.7,
+        "reviewTitle": "Cosy Italian food with easy dinner appeal",
+        "reviewBody": "Bella Roma feels like a comfortable weeknight dinner place. The food is familiar, the room has a warm feeling, and it suits a group that wants pasta, conversation, and a relaxed pace.",
+        "amountSpent": "$32",
+        "spentDetails": "Pasta and shared starter"
+      },
+      {
+        "name": "Rodrigo",
+        "rating": 8.9,
+        "reviewTitle": "A solid pick when you want pasta",
+        "reviewBody": "This is not trying to reinvent Italian food, and that is part of why it works. I would go back when I want something filling, friendly, and easy to share.",
+        "amountSpent": "$34",
+        "spentDetails": "Pasta, drink, and dessert"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "felons-brewing-co",
+    "restaurantName": "Felons Brewing Co",
+    "category": "Australian",
+    "cuisine": "Pub Food",
+    "location": "Howard Smith Wharves",
+    "priceRange": "$$",
+    "rating": 8.0,
+    "createdAt": "2026-08-16T01:29:29",
+    "tags": [
+      "trending",
+      "australian",
+      "group friendly",
+      "riverside"
+    ],
+    "keywords": [
+      "brisbane river",
+      "pub food",
+      "casual",
+      "drinks",
+      "group dinner"
+    ],
+    "image": "chad-montano-unsplash.webp",
+    "imagePosition": "center",
+    "description": "Riverside food and drinks with a relaxed Brisbane atmosphere, good for groups and casual afternoons.",
+    "address": "Howard Smith Wharves, Brisbane QLD",
+    "websiteUrl": "https://felonsbrewingco.com.au",
+    "instagramUrl": "https://www.instagram.com/felonsbrewingco",
+    "reviewers": [
+      {
+        "name": "Henrique",
+        "rating": 7.8,
+        "reviewTitle": "Easy Brisbane energy by the river",
+        "reviewBody": "Felons works well when the plan is simple: food, drinks, river views, and a place where a group can relax without overthinking the night. The food is casual rather than fancy, but the atmosphere carries the experience.",
+        "amountSpent": "$34",
+        "spentDetails": "Burger $24 + drink $10"
+      },
+      {
+        "name": "Rodrigo",
+        "rating": 8.2,
+        "reviewTitle": "A strong pick for groups and visitors",
+        "reviewBody": "This is the kind of place I would take someone visiting Brisbane. It feels social, open, and easy to enjoy. It is not the cheapest option, but the location makes it feel worth it.",
+        "amountSpent": "$38",
+        "spentDetails": "Pizza $26 + soft drink $12"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "nodo",
+    "restaurantName": "Nodo",
+    "category": "Healthy",
+    "cuisine": "Cafe",
+    "location": "Newstead",
+    "priceRange": "$$",
+    "rating": 8.4,
+    "createdAt": "2026-08-16T01:29:29",
+    "tags": [
+      "student pick",
+      "healthy",
+      "cafe",
+      "brunch"
+    ],
+    "keywords": [
+      "brunch",
+      "cafe",
+      "healthy",
+      "doughnuts",
+      "coffee",
+      "student pick"
+    ],
+    "image": "bella-roma.webp",
+    "imagePosition": "center",
+    "description": "Bright cafe option with doughnuts, brunch plates, and a lighter student-friendly feel.",
+    "address": "Newstead, Brisbane QLD",
+    "websiteUrl": "https://www.nodo.com.au",
+    "instagramUrl": "https://www.instagram.com/nododonuts",
+    "reviewers": [
+      {
+        "name": "Henrique",
+        "rating": 8.3,
+        "reviewTitle": "A polished cafe that still feels casual",
+        "reviewBody": "Nodo feels like a good middle ground between a quick cafe stop and a proper brunch. The menu is lighter, the space is easy to sit in, and it works well when you want something fresh without making lunch complicated.",
+        "amountSpent": "$27",
+        "spentDetails": "Brunch plate $21 + coffee $6"
+      },
+      {
+        "name": "Rodrigo",
+        "rating": 8.5,
+        "reviewTitle": "Good for a slower student morning",
+        "reviewBody": "I like this as a student pick because it feels nice without becoming too formal. It is still a treat, but it is practical enough for brunch, coffee, or catching up with someone between busy days.",
+        "amountSpent": "$25",
+        "spentDetails": "Doughnut $6 + bowl $19"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "eat-street-northshore",
+    "restaurantName": "Eat Street Northshore",
+    "category": "Market",
+    "cuisine": "Street Food",
+    "location": "Hamilton",
+    "priceRange": "$$",
+    "rating": 8.7,
+    "createdAt": "2026-08-16T01:29:29",
+    "tags": [
+      "trending",
+      "student pick",
+      "street food",
+      "group friendly"
+    ],
+    "keywords": [
+      "street food",
+      "market",
+      "night out",
+      "brisbane",
+      "student pick",
+      "trending"
+    ],
+    "image": "taros-ramen.webp",
+    "imagePosition": "center",
+    "description": "Open-air food market with lots of choices, colourful energy, and an easy night-out feeling.",
+    "address": "Hamilton, Brisbane QLD",
+    "websiteUrl": "https://eatstreetnorthshore.com.au",
+    "instagramUrl": "https://www.instagram.com/eatstreetnorthshore",
+    "reviewers": [
+      {
+        "name": "Henrique",
+        "rating": 8.6,
+        "reviewTitle": "Lots of options without needing a plan",
+        "reviewBody": "Eat Street is less about one perfect dish and more about choice. It suits groups because everyone can find something different, and the whole space feels lively enough to make dinner feel like an event.",
+        "amountSpent": "$32",
+        "spentDetails": "Street food plate $22 + dessert $10"
+      },
+      {
+        "name": "Rodrigo",
+        "rating": 8.8,
+        "reviewTitle": "A fun option when nobody can choose",
+        "reviewBody": "This is one of the easiest recommendations for a group. You do not need everyone to agree on one cuisine, which makes it useful for students and friends. It is busy, but that is part of the experience.",
+        "amountSpent": "$35",
+        "spentDetails": "Main meal $24 + drink $7 + dessert $4"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "southside",
+    "restaurantName": "Southside",
+    "category": "Asian",
+    "cuisine": "Asian Fusion",
+    "location": "South Brisbane",
+    "priceRange": "$$$",
+    "rating": 8.7,
+    "createdAt": "2026-08-16T01:31:56",
+    "tags": [
+      "trending",
+      "asian",
+      "dinner",
+      "date night"
+    ],
+    "keywords": [
+      "asian fusion",
+      "south brisbane",
+      "dinner",
+      "trending",
+      "date night"
+    ],
+    "image": "jakub-kapusnak-unsplash.webp",
+    "imagePosition": "center",
+    "description": "Modern Asian dining near South Bank with polished plates, strong flavours, and a night-out feeling.",
+    "reviewers": [
+      {
+        "name": "Henrique",
+        "rating": 8.8,
+        "reviewTitle": "Polished, flavourful, and good for sharing",
+        "reviewBody": "Southside has the kind of menu that works best when people order a few dishes for the table. The flavours are strong, the space feels polished, and it is a good choice when dinner needs to feel a bit more special."
+      },
+      {
+        "name": "Rodrigo",
+        "rating": 8.6,
+        "reviewTitle": "A save-it-for-a-good-night kind of place",
+        "reviewBody": "This is not the everyday student lunch option, but it works really well for a planned dinner. I would go here when I want something with more atmosphere, especially around South Brisbane or South Bank."
       }
     ]
   }

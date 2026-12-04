@@ -11,7 +11,11 @@ function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   function toggleMenu() {
-    setIsMenuOpen(!isMenuOpen);
+    setIsMenuOpen((isOpen) => !isOpen);
+  }
+
+  function closeMenu() {
+    setIsMenuOpen(false);
   }
 
   useEffect(() => {
@@ -102,36 +106,43 @@ function Header() {
       <div className="header__container">
         <div className="header__topbar">
           <div className="header__logo">
-            <NavLink to="/" className="header__logo--link">
+            <NavLink to="/" className="header__logo--link" onClick={closeMenu}>
               <img src={logoVertical} alt="Logo" className="header__logo--img" />
             </NavLink>
           </div>
-          <button className={`header__nav--toggle ${isMenuOpen ? "is-open" : ""}`} aria-label="Open Menu" onClick={toggleMenu}>
+          <button
+            type="button"
+            className={`header__nav--toggle ${isMenuOpen ? "is-open" : ""}`}
+            aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={isMenuOpen}
+            aria-controls="site-navigation-panel"
+            onClick={toggleMenu}
+          >
             <div className="header__nav--toggle-icon header__nav--toggle-icon-1"></div>
             <div className="header__nav--toggle-icon header__nav--toggle-icon-2"></div>
             <div className="header__nav--toggle-icon header__nav--toggle-icon-3"></div>
           </button>
         </div>
 
-        <div className={`header__mobile-panel ${isMenuOpen ? "is-open" : ""}`}>
+        <div id="site-navigation-panel" className={`header__mobile-panel ${isMenuOpen ? "is-open" : ""}`}>
           <nav className="header__nav--menu">
-            <NavLink to="/" className="header__nav--menu-link">
+            <NavLink to="/" className="header__nav--menu-link" onClick={closeMenu}>
               Home
             </NavLink>
-            <NavLink to="/about-us" className="header__nav--menu-link">
+            <NavLink to="/about-us" className="header__nav--menu-link" onClick={closeMenu}>
               About Us
             </NavLink>
-            <NavLink to="/all-reviews" className="header__nav--menu-link">
+            <NavLink to="/all-reviews" className="header__nav--menu-link" onClick={closeMenu}>
               All Reviews
             </NavLink>
-            <NavLink to="/trending-spots" className="header__nav--menu-link">
+            <NavLink to="/trending-spots" className="header__nav--menu-link" onClick={closeMenu}>
               Trending Spots
             </NavLink>
-            <NavLink to="/student-picks" className="header__nav--menu-link">
+            <NavLink to="/student-picks" className="header__nav--menu-link" onClick={closeMenu}>
               Student Picks
             </NavLink>
             {!isDemo && (
-              <NavLink to="/contact" className="header__nav--menu-link">
+              <NavLink to="/contact" className="header__nav--menu-link" onClick={closeMenu}>
                 Contact
               </NavLink>
             )}
