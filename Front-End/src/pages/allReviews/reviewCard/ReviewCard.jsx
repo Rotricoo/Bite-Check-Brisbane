@@ -6,7 +6,7 @@ function ReviewCard({ review, variant = "hero" }) {
     <Link to={`/reviews/${review.slug}`} className={`review-card review-card--${variant}`} aria-label={`Read the full review for ${review.restaurantName}`}>
       <img
         src={review.image}
-        alt={`${review.restaurantName} food`}
+        alt={review.imageAlt ?? `${review.restaurantName} food`}
         className="review-card__image"
         style={{ "--review-image-position": review.imagePosition || "center" }}
       />
