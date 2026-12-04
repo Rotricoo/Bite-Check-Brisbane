@@ -1,0 +1,103 @@
+[
+  {
+    "id": 1,
+    "slug": "laneway-rice-kitchen",
+    "restaurantName": "Laneway Rice Kitchen",
+    "category": "Restaurant",
+    "cuisine": "Japanese",
+    "location": "South Brisbane",
+    "priceRange": "$",
+    "tags": [
+      "student pick"
+    ],
+    "image": "hero-homepage.jpg",
+    "description": "A ginger rice bowl with pickled vegetables makes a quick lunch between lectures.",
+    "rating": 7.5,
+    "createdAt": "2026-06-01",
+    "reviewers": [
+      {
+        "name": "Demo reviewer",
+        "rating": 7.5,
+        "amountSpent": "$12",
+        "reviewTitle": "A quick lunch before class",
+        "reviewBody": "The pickles cut through the sweetness of the ginger. The small bowl was enough for lunch."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "paper-lantern-table",
+    "restaurantName": "Paper Lantern Table",
+    "category": "Restaurant",
+    "cuisine": "Fusion",
+    "location": "West End",
+    "priceRange": "$$",
+    "tags": [
+      "trending"
+    ],
+    "image": "homepage-trendingSpots.webp",
+    "description": "A share plate pairs crisp vegetables with a smoky sesame dressing.",
+    "rating": 8.0,
+    "createdAt": "2026-06-02",
+    "reviewers": [
+      {
+        "name": "Demo reviewer",
+        "rating": 8.0,
+        "amountSpent": "$22",
+        "reviewTitle": "Bring a friend",
+        "reviewBody": "The sesame dressing was the highlight. Splitting two plates made more sense than ordering one each."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "courtyard-lunch-club",
+    "restaurantName": "Courtyard Lunch Club",
+    "category": "Cafe",
+    "cuisine": "Australian",
+    "location": "Kelvin Grove",
+    "priceRange": "$",
+    "tags": [
+      "student pick",
+      "trending"
+    ],
+    "image": "homepage-studentPicks.webp",
+    "description": "A toasted pumpkin sandwich comes with a tart apple slaw.",
+    "rating": 8.5,
+    "createdAt": "2026-06-03",
+    "reviewers": [
+      {
+        "name": "Demo reviewer",
+        "rating": 8.5,
+        "amountSpent": "$11",
+        "reviewTitle": "Good value on a short break",
+        "reviewBody": "The toast held its crunch, even with the slaw tucked inside. I would order the half portion for a lighter lunch."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "market-corner-kitchen",
+    "restaurantName": "Market Corner Kitchen",
+    "category": "Cafe",
+    "cuisine": "Mediterranean",
+    "location": "New Farm",
+    "priceRange": "$$",
+    "tags": [
+      "trending"
+    ],
+    "image": "allreviews-bg--header.webp",
+    "description": "Lemon chickpeas and warm flatbread make a filling afternoon plate.",
+    "rating": 9.0,
+    "createdAt": "2026-06-04",
+    "reviewers": [
+      {
+        "name": "Demo reviewer",
+        "rating": 9.0,
+        "amountSpent": "$19",
+        "reviewTitle": "Worth taking a seat",
+        "reviewBody": "The flatbread came warm enough to scoop up the chickpeas. Leave time for a sit-down meal."
+      }
+    ]
+  }
+]

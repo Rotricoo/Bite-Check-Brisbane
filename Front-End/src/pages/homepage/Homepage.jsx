@@ -1,3 +1,4 @@
+import { isDemo } from "../../demoMode.js";
 import "./Homepage.scss";
 import { Link } from "react-router-dom";
 import { useState } from "react";
@@ -5,9 +6,9 @@ import { subscribeToNewsletter } from "../../services/newsletterAPI.js";
 //videos and images
 import heroVideo from "../../assets/videos/hero-homepage.mp4";
 import heroImage from "../../assets/img/hero-homepage.jpg";
-import aboutUsImage from "../../assets/img/homepage-aboutUs.png";
-import trendingSpotImage from "../../assets/img/homepage-trendingSpots.jpg";
-import studentPicksImage from "../../assets/img/homepage-studentPicks.jpg";
+import aboutUsImage from "../../assets/img/homepage-aboutUs.webp";
+import trendingSpotImage from "../../assets/img/homepage-trendingSpots.webp";
+import studentPicksImage from "../../assets/img/homepage-studentPicks.webp";
 // Icons
 import newsletterIcon from "../../assets/icons/homepage-news-icon.svg";
 import instagramIcon from "../../assets/icons/socialMedia-instagram-icon.svg";
@@ -121,96 +122,100 @@ function Homepage() {
           </div>
         </div>
 
-        <div className="homepage__newsletter">
-          <div className="homepage__newsletter--content">
-            <div className="homepage__newsletter--intro">
-              <img src={newsletterIcon} alt="Newsletter" className="homepage__newsletter--icon" />
-              <div className="homepage__newsletter--text">
-                <h2 className="homepage__newsletter--title">Join our bite list</h2>
-                <p className="homepage__newsletter--description">
-                  Get fresh Brisbane food finds, student-friendly picks, and honest reviews from two local perspectives, straight to your inbox.
-                </p>
+        {!isDemo && (
+          <>
+            <div className="homepage__newsletter">
+              <div className="homepage__newsletter--content">
+                <div className="homepage__newsletter--intro">
+                  <img src={newsletterIcon} alt="Newsletter" className="homepage__newsletter--icon" />
+                  <div className="homepage__newsletter--text">
+                    <h2 className="homepage__newsletter--title">Join our bite list</h2>
+                    <p className="homepage__newsletter--description">
+                      Get fresh Brisbane food finds, student-friendly picks, and honest reviews from two local perspectives, straight to your inbox.
+                    </p>
+                  </div>
+                </div>
+                <form className="homepage__newsletter--form" onSubmit={handleNewsletterSubmit}>
+                  <input name="newsletterEmail" type="email" placeholder="Enter your email" aria-label="Enter your email" required />
+
+                  <button type="submit" className="homepage__newsletter--button">
+                    Subscribe
+                  </button>
+
+                  {newsletterMessage && <p className="homepage__newsletter--message">{newsletterMessage}</p>}
+                </form>
               </div>
             </div>
-            <form className="homepage__newsletter--form" onSubmit={handleNewsletterSubmit}>
-              <input name="newsletterEmail" type="email" placeholder="Enter your email" aria-label="Enter your email" required />
 
-              <button type="submit" className="homepage__newsletter--button">
-                Subscribe
-              </button>
+            <div className="homepage__contact">
+              <div className="homepage__contact--content">
+                <h2 className="homepage__contact--title">Get in touch with us</h2>
+                <div className="homepage__contact--info">
+                  <div className="homepage__contact--left">
+                    <div className="homepage__contact--row">
+                      <p className="homepage__contact--label">E-mail</p>
+                      <a href="mailto:bitecheckbrisbane@gmail.com" className="homepage__contact--email-link" aria-label="Send us an email">
+                        bitecheckbrisbane@gmail.com
+                      </a>
+                    </div>
 
-              {newsletterMessage && <p className="homepage__newsletter--message">{newsletterMessage}</p>}
-            </form>
-          </div>
-        </div>
+                    <div className="homepage__contact--row">
+                      <p className="homepage__contact--label">Social Media</p>
+                      <div className="homepage__contact--socials">
+                        <a
+                          href="https://www.instagram.com/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="homepage__contact--socials-link"
+                          aria-label="Visit our Instagram"
+                        >
+                          <img src={instagramIcon} alt="Instagram Icon" className="homepage__contact--socials-icon" />
+                        </a>
+                        <a
+                          href="https://www.facebook.com/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="homepage__contact--socials-link"
+                          aria-label="Visit our Facebook"
+                        >
+                          <img src={facebookIcon} alt="Facebook Icon" className="homepage__contact--socials-icon" />
+                        </a>
+                        <a
+                          href="https://www.twitter.com/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="homepage__contact--socials-link"
+                          aria-label="Visit our X (Twitter)"
+                        >
+                          <img src={twitterIcon} alt="Twitter Icon" className="homepage__contact--socials-icon" />
+                        </a>
+                        <a
+                          href="https://www.tiktok.com/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="homepage__contact--socials-link"
+                          aria-label="Visit our TikTok"
+                        >
+                          <img src={tiktokIcon} alt="TikTok Icon" className="homepage__contact--socials-icon" />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
 
-        <div className="homepage__contact">
-          <div className="homepage__contact--content">
-            <h2 className="homepage__contact--title">Get in touch with us</h2>
-            <div className="homepage__contact--info">
-              <div className="homepage__contact--left">
-                <div className="homepage__contact--row">
-                  <p className="homepage__contact--label">E-mail</p>
-                  <a href="mailto:bitecheckbrisbane@gmail.com" className="homepage__contact--email-link" aria-label="Send us an email">
-                    bitecheckbrisbane@gmail.com
-                  </a>
-                </div>
+                  <div className="homepage__contact--divider"></div>
 
-                <div className="homepage__contact--row">
-                  <p className="homepage__contact--label">Social Media</p>
-                  <div className="homepage__contact--socials">
-                    <a
-                      href="https://www.instagram.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="homepage__contact--socials-link"
-                      aria-label="Visit our Instagram"
-                    >
-                      <img src={instagramIcon} alt="Instagram Icon" className="homepage__contact--socials-icon" />
-                    </a>
-                    <a
-                      href="https://www.facebook.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="homepage__contact--socials-link"
-                      aria-label="Visit our Facebook"
-                    >
-                      <img src={facebookIcon} alt="Facebook Icon" className="homepage__contact--socials-icon" />
-                    </a>
-                    <a
-                      href="https://www.twitter.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="homepage__contact--socials-link"
-                      aria-label="Visit our X (Twitter)"
-                    >
-                      <img src={twitterIcon} alt="Twitter Icon" className="homepage__contact--socials-icon" />
-                    </a>
-                    <a
-                      href="https://www.tiktok.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="homepage__contact--socials-link"
-                      aria-label="Visit our TikTok"
-                    >
-                      <img src={tiktokIcon} alt="TikTok Icon" className="homepage__contact--socials-icon" />
-                    </a>
+                  <div className="homepage__contact--right">
+                    <h3 className="homepage__contact--submitPlace-title">Got a place we should try?</h3>
+                    <p className="homepage__contact--submitPlace-description">Send us a food spot, hidden gem, or viral place you want us to review next.</p>
+                    <Link to="/contact" className="homepage__contact--submitPlace-button">
+                      Submit a Place
+                    </Link>
                   </div>
                 </div>
               </div>
-
-              <div className="homepage__contact--divider"></div>
-
-              <div className="homepage__contact--right">
-                <h3 className="homepage__contact--submitPlace-title">Got a place we should try?</h3>
-                <p className="homepage__contact--submitPlace-description">Send us a food spot, hidden gem, or viral place you want us to review next.</p>
-                <Link to="/contact" className="homepage__contact--submitPlace-button">
-                  Submit a Place
-                </Link>
-              </div>
             </div>
-          </div>
-        </div>
+          </>
+        )}
       </section>
     </>
   );

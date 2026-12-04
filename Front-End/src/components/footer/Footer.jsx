@@ -1,3 +1,4 @@
+import { isDemo } from "../../demoMode.js";
 import { NavLink } from "react-router-dom";
 import logoHorizontalDarkMode from "../../assets/brand/Logo-horizontal-darkMode.png";
 import "./footer.scss";
@@ -28,9 +29,11 @@ function Footer() {
                 <li>
                   <NavLink to="/student-picks">Student Picks</NavLink>
                 </li>
-                <li>
-                  <NavLink to="/contact">Contact</NavLink>
-                </li>
+                {!isDemo && (
+                  <li>
+                    <NavLink to="/contact">Contact</NavLink>
+                  </li>
+                )}
               </ul>
             </div>
           </div>
@@ -51,7 +54,10 @@ function Footer() {
           <p className="footer__bottom-info">A student project created for Web Development (NIT1101) - Victoria University</p>
           <p className="footer__bottom-copyright">
             © 2026 Bite Check Brisbane | <NavLink to="/privacy-policy"> Privacy Policy </NavLink> | <NavLink to="/terms-of-use">Terms of Use</NavLink> |
-            <NavLink to="/accessibility"> Accessibility </NavLink> |<NavLink to="/contact"> Contact</NavLink> |<NavLink to="/admin"> Admin</NavLink>
+            <NavLink to="/accessibility"> Accessibility </NavLink>
+            {!isDemo && (
+              <> | <NavLink to="/contact">Contact</NavLink> | <NavLink to="/admin">Admin</NavLink></>
+            )}
           </p>
         </div>
       </div>

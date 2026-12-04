@@ -8,7 +8,7 @@ import { getFilteredReviews, getTopRatedSearchResults } from "../../services/rev
 import FilterGroup from "./filterGroup/FilterGroup";
 
 // Import images and videos
-import allreviewsHeroBackground from "../../assets/img/allreviews-bg--header.jpg";
+import allreviewsHeroBackground from "../../assets/img/allreviews-bg--header.webp";
 
 function AllReviews() {
   const [reviews, setReviews] = useState([]);

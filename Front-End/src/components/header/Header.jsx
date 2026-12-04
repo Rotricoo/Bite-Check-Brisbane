@@ -1,3 +1,4 @@
+import { isDemo } from "../../demoMode.js";
 import { useEffect, useState } from "react";
 import { NavLink } from "react-router-dom";
 import logoVertical from "../../assets/brand/logo-vertical.png";
@@ -129,9 +130,11 @@ function Header() {
             <NavLink to="/student-picks" className="header__nav--menu-link">
               Student Picks
             </NavLink>
-            <NavLink to="/contact" className="header__nav--menu-link">
-              Contact
-            </NavLink>
+            {!isDemo && (
+              <NavLink to="/contact" className="header__nav--menu-link">
+                Contact
+              </NavLink>
+            )}
           </nav>
           <div className="header__weather">
             <div className="header__weather--container">

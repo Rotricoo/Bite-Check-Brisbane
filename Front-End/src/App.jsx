@@ -1,4 +1,5 @@
-import { Routes, Route } from "react-router-dom";
+import { isDemo } from "./demoMode.js";
+import { Routes, Route, Navigate } from "react-router-dom";
 import AboutUs from "./pages/aboutUs/AboutUs";
 import AllReviews from "./pages/allReviews/AllReviews";
 import TrendingSpots from "./pages/trendingSpots/TrendingSpots";
@@ -20,11 +21,12 @@ function App() {
         <Route path="/reviews/:slug" element={<ReviewDetails />} />
         <Route path="/trending-spots" element={<TrendingSpots />} />
         <Route path="/student-picks" element={<StudentPicks />} />
-        <Route path="/contact" element={<Contact />} />
-        <Route path="/admin" element={<AdminLogin />} />
+        {!isDemo && <Route path="/contact" element={<Contact />} />}
+        {!isDemo && <Route path="/admin" element={<AdminLogin />} />}
         <Route path="/privacy-policy" element={<LegalPage page="privacy" />} />
         <Route path="/terms-of-use" element={<LegalPage page="terms" />} />
         <Route path="/accessibility" element={<LegalPage page="accessibility" />} />
+        {isDemo && <Route path="*" element={<Navigate to="/" replace />} />}
       </Routes>
     </Layout>
   );

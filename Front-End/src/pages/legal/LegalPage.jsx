@@ -1,3 +1,4 @@
+import { isDemo } from "../../demoMode.js";
 import { Link } from "react-router-dom";
 import "./LegalPage.scss";
 
@@ -10,11 +11,11 @@ const legalPages = {
     sections: [
       {
         title: "What we collect",
-        text: "The contact form may collect a visitor name, email address, subject, and message so the form can demonstrate a working database connection.",
+        text: isDemo ? "The portfolio demo has no contact or newsletter forms." : "The contact form may collect a visitor name, email address, subject, and message so the form can demonstrate a working database connection.",
       },
       {
         title: "How we use it",
-        text: "Submitted contact details are used only for testing, assessment, and project demonstration. They are not used for marketing or shared with third parties.",
+        text: isDemo ? "The venues, reviews, prices, and ratings are fictional." : "Submitted contact details are used only for testing, assessment, and project demonstration. They are not used for marketing or shared with third parties.",
       },
       {
         title: "Project context",
@@ -56,7 +57,7 @@ const legalPages = {
       },
       {
         title: "Feedback",
-        text: "Visitors can use the contact page to report accessibility issues or suggest improvements for future versions of the project.",
+        text: isDemo ? "The contact form is disabled in this portfolio demo." : "Visitors can use the contact page to report accessibility issues or suggest improvements for future versions of the project.",
       },
     ],
   },
