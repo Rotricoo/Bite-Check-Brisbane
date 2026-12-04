@@ -1,3 +1,4 @@
+![BiteCheck’s animated homepage hero](./Front-End/src/assets/@readMe/bitecheck-hero.gif)
 # BiteCheck Brisbane
 
 BiteCheck is a full-stack food review website built to help students find affordable places to eat in Brisbane. Reviews highlight what we ordered, what it cost, and whether we’d go back, with filters for location, price, category and rating.
